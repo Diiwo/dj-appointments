@@ -3,8 +3,8 @@
 ✅ Monolitic reuse
 
 ```bash
-dj_users/
-├── dj_users/                    ← App as package
+dj_appointments/
+├── dj_appointments/                    ← App as package
 │   ├── __init__.py
 │   ├── apps.py                  ← AppConfig
 │   ├── models.py
@@ -28,8 +28,8 @@ dj_users/
 🧱 In the future migrate to microservice:
 
 ```bash
-dj_users/
-├── dj_users/                    ← still being DjangoApp
+dj_appointments/
+├── dj_appointments/                    ← still being DjangoApp
 │   └── ...
 ├── manage.py                    ← now has a new entrypoint
 ├── config/                      ← new djangoProject
@@ -51,6 +51,6 @@ And you can have this microservice expose:
 
   # Locale generation (ej.):
   ```bash
-  cd dj-users/dj_users
+  cd dj-ppointments/dj_appointments
   django-admin makemessages -l es --extension=py --ignore='*/migrations/*'
   ```
